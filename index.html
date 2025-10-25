@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabelas Verdade - Lógica Proposicional</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Tabelas Verdade - Lógica Proposicional</h1>
+    <p>Conectivos: <strong>∧</strong> (E), <strong>∨</strong> (OU), <strong>→</strong> (Se...então), <strong>↔</strong> (Se e somente se)</p>
+  </header>
+
+  <main>
+    <!-- 1 -->
+    <section>
+      <h2>1. Eu estudei para a prova e fiz todos os exercícios</h2>
+      <p><strong>Forma lógica:</strong> p ∧ q</p>
+      <table>
+        <tr><th>p</th><th>q</th><th>p ∧ q</th></tr>
+        <tr><td>V</td><td>V</td><td>V</td></tr>
+        <tr><td>V</td><td>F</td><td>F</td></tr>
+        <tr><td>F</td><td>V</td><td>F</td></tr>
+        <tr><td>F</td><td>F</td><td>F</td></tr>
+      </table>
+    </section>
+
+    <!-- 2 -->
+    <section>
+      <h2>2. Eu vou ao cinema ou fico em casa assistindo séries</h2>
+      <p><strong>Forma lógica:</strong> p ∨ q</p>
+      <table>
+        <tr><th>p</th><th>q</th><th>p ∨ q</th></tr>
+        <tr><td>V</td><td>V</td><td>V</td></tr>
+        <tr><td>V</td><td>F</td><td>V</td></tr>
+        <tr><td>F</td><td>V</td><td>V</td></tr>
+        <tr><td>F</td><td>F</td><td>F</td></tr>
+      </table>
+    </section>
+
+    <!-- 3 -->
+    <section>
+      <h2>3. Se eu acordar cedo, então conseguirei pegar o ônibus</h2>
+      <p><strong>Forma lógica:</strong> p → q</p>
+      <table>
+        <tr><th>p</th><th>q</th><th>p → q</th></tr>
+        <tr><td>V</td><td>V</td><td>V</td></tr>
+        <tr><td>V</td><td>F</td><td>F</td></tr>
+        <tr><td>F</td><td>V</td><td>V</td></tr>
+        <tr><td>F</td><td>F</td><td>V</td></tr>
+      </table>
+    </section>
+
+    <!-- 4 -->
+    <section>
+      <h2>4. Se eu estudar muito, então passarei na prova e ganharei um presente</h2>
+      <p><strong>Forma lógica:</strong> p → (q ∧ r)</p>
+      <table>
+        <tr><th>p</th><th>q</th><th>r</th><th>q ∧ r</th><th>p → (q ∧ r)</th></tr>
+        <tr><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td></tr>
+        <tr><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td></tr>
+        <tr><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td></tr>
+        <tr><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td></tr>
+        <tr><td>F</td><td>V</td><td>V</td><td>V</td><td>V</td></tr>
+        <tr><td>F</td><td>V</td><td>F</td><td>F</td><td>V</td></tr>
+        <tr><td>F</td><td>F</td><td>V</td><td>F</td><td>V</td></tr>
+        <tr><td>F</td><td>F</td><td>F</td><td>F</td><td>V</td></tr>
+      </table>
+    </section>
+
+    <!-- 5 -->
+    <section>
+      <h2>5. Eu vou jogar videogame ou vou estudar lógica de programação</h2>
+      <p><strong>Forma lógica:</strong> p ∨ q</p>
+      <table>
+        <tr><th>p</th><th>q</th><th>p ∨ q</th></tr>
+        <tr><td>V</td><td>V</td><td>V</td></tr>
+        <tr><td>V</td><td>F</td><td>V</td></tr>
+        <tr><td>F</td><td>V</td><td>V</td></tr>
+        <tr><td>F</td><td>F</td><td>F</td></tr>
+      </table>
+    </section>
+
+    <!-- 6 -->
+    <section>
+      <h2>6. Eu comi pizza e tomei refrigerante</h2>
+      <p><strong>Forma lógica:</strong> p ∧ q</p>
+      <table>
+        <tr><th>p</th><th>q</th><th>p ∧ q</th></tr>
+        <tr><td>V</td><td>V</td><td>V</td></tr>
+        <tr><td>V</td><td>F</td><td>F</td></tr>
+        <tr><td>F</td><td>V</td><td>F</td></tr>
+        <tr><td>F</td><td>F</td><td>F</td></tr>
+      </table>
+    </section>
+
+    <!-- 7 -->
+    <section>
+      <h2>7. Se eu tiver dinheiro, então viajarei nas férias</h2>
+      <p><strong>Forma lógica:</strong> p → q</p>
+      <table>
+        <tr><th>p</th><th>q</th><th>p → q</th></tr>
+        <tr><td>V</td><td>V</td><td>V</td></tr>
+        <tr><td>V</td><td>F</td><td>F</td></tr>
+        <tr><td>F</td><td>V</td><td>V</td></tr>
+        <tr><td>F</td><td>F</td><td>V</td></tr>
+      </table>
+    </section>
+
+    <!-- 8 -->
+    <section>
+      <h2>8. Eu lerei um livro se e somente se terminar meu trabalho</h2>
+      <p><strong>Forma lógica:</strong> p ↔ q</p>
+      <table>
+        <tr><th>p</th><th>q</th><th>p ↔ q</th></tr>
+        <tr><td>V</td><td>V</td><td>V</td></tr>
+        <tr><td>V</td><td>F</td><td>F</td></tr>
+        <tr><td>F</td><td>V</td><td>F</td></tr>
+        <tr><td>F</td><td>F</td><td>V</td></tr>
+      </table>
+    </section>
+
+    <!-- 9 -->
+    <section>
+      <h2>9. Se estiver sol, então irei à praia ou ao parque</h2>
+      <p><strong>Forma lógica:</strong> p → (q ∨ r)</p>
+      <table>
+        <tr><th>p</th><th>q</th><th>r</th><th>q ∨ r</th><th>p → (q ∨ r)</th></tr>
+        <tr><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td></tr>
+        <tr><td>V</td><td>V</td><td>F</td><td>V</td><td>V</td></tr>
+        <tr><td>V</td><td>F</td><td>V</td><td>V</td><td>V</td></tr>
+        <tr><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td></tr>
+        <tr><td>F</td><td>V</td><td>V</td><td>V</td><td>V</td></tr>
+        <tr><td>F</td><td>V</td><td>F</td><td>V</td><td>V</td></tr>
+        <tr><td>F</td><td>F</td><td>V</td><td>V</td><td>V</td></tr>
+        <tr><td>F</td><td>F</td><td>F</td><td>F</td><td>V</td></tr>
+      </table>
+    </section>
+
+    <!-- 10 -->
+    <section>
+      <h2>10. Eu farei um bolo se e somente se comprar os ingredientes</h2>
+      <p><strong>Forma lógica:</strong> p ↔ q</p>
+      <table>
+        <tr><th>p</th><th>q</th><th>p ↔ q</th></tr>
+        <tr><td>V</td><td>V</td><td>V</td></tr>
+        <tr><td>V</td><td>F</td><td>F</td></tr>
+        <tr><td>F</td><td>V</td><td>F</td></tr>
+        <tr><td>F</td><td>F</td><td>V</td></tr>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desenvolvido por Paulo Henrique ⚡ | Conectivos e Tabela Verdade</p>
+  </footer>
+
+</body>
+</html>
